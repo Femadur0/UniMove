@@ -42,11 +42,9 @@ O projeto utiliza princípios de **metodologia ágil**, organizando o desenvolvi
 
 ## Nomes
 * Alice Rocha 
-* Felipe Maduro
-* Igor Santos 
+* Felipe Maduro 
 * Jean Guilherme 
 * Luiz Pedro
-* Pedro Cano
 * Samuel Celli
 * Theodoro Portapilla
 
